@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Marketing Estratégico: Brasil vs Global - Maria CMO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- 
+    Paleta de Cores: "Cosmetic Executive"
+    Primária: #4C1D95 (Roxo Profundo)
+    Secundária: #EC4899 (Rosa Vibrante)
+    Destaque: #14B8A6 (Teal)
+    Neutro: #F3F4F6 (Cinza)
+    -->
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+            color: #1F2937;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #4C1D95, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            height: 400px;
+            max-height: 500px;
+        }
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 300px;
+            }
+        }
+        .ai-card {
+            background: linear-gradient(135deg, #ffffff 0%, #fdf2f8 100%);
+            border: 1px solid #fbcfe8;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4C1D95; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EC4899; 
+        }
+        .loading-dots:after {
+            content: '.';
+            animation: dots 1.5s steps(5, end) infinite;
+        }
+        @keyframes dots {
+            0%, 20% { content: '.'; }
+            40% { content: '..'; }
+            60% { content: '...'; }
+            80%, 100% { content: ''; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-purple-900 rounded-full flex items-center justify-center text-white font-bold text-xl">M</div>
+                <span class="font-bold text-xl text-gray-800">Maria <span class="text-pink-500">CMO</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
+                <a href="#context" class="hover:text-purple-800 transition">Contexto</a>
+                <a href="#perfect-store" class="hover:text-purple-800 transition">Loja Perfeita</a>
+                <a href="#digital" class="hover:text-purple-800 transition">Trade Digital</a>
+                <a href="#ai-intelligence" class="hover:text-purple-800 transition">IA Estratégica</a>
+                <a href="#references" class="hover:text-purple-800 transition">Referências</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="relative bg-gradient-to-br from-purple-900 via-purple-800 to-pink-700 text-white py-20 px-6">
+        <div class="container mx-auto text-center max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Trade Marketing Estratégico <br>em Beauty & Pharma</h1>
+            <p class="text-lg md:text-xl text-purple-100 mb-8 leading-relaxed">
+                "Trade Marketing não é mais apenas execução tática. É a ponte estratégica entre o Equity da Marca e a Realidade Comercial. Entender o <strong>Shopper</strong> é nossa moeda definitiva."
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-4 py-2 bg-white/20 backdrop-blur rounded-full text-sm font-semibold">💊 Farmacêutico</span>
+                <span class="px-4 py-2 bg-white/20 backdrop-blur rounded-full text-sm font-semibold">💄 Cosméticos</span>
+                <span class="px-4 py-2 bg-white/20 backdrop-blur rounded-full text-sm font-semibold">🧴 Cuidados Pessoais</span>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 py-12 space-y-20">
+
+        <!-- SEÇÃO IA: Central de Inteligência -->
+        <section id="ai-intelligence" class="scroll-mt-24">
+            <div class="ai-card p-8 rounded-3xl shadow-xl border-2 border-pink-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl">✨</div>
+                
+                <div class="max-w-3xl mb-10">
+                    <h2 class="text-3xl font-bold text-purple-900 mb-4">Central de Inteligência Maria CMO ✨</h2>
+                    <p class="text-gray-600">Utilize nossa IA treinada em GTM e Trade para gerar planos de ação baseados nos dados deste infográfico.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Ferramenta 1: Insight de Mercado -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-purple-50">
+                        <h3 class="font-bold text-purple-800 mb-4 flex items-center">
+                            Gerar Insight Estratégico ✨
+                        </h3>
+                        <p class="text-xs text-gray-500 mb-4">Analisa a fragmentação do mercado brasileiro vs global para sugerir foco de canal.</p>
+                        <button onclick="generateInsight()" id="insightBtn" class="w-full bg-purple-700 hover:bg-purple-800 text-white font-bold py-3 rounded-xl transition shadow-lg flex items-center justify-center">
+                            Obter Insight de Execução ✨
+                        </button>
+                        <div id="insightResult" class="mt-4 text-sm text-gray-700 hidden bg-purple-50 p-4 rounded-lg border-l-4 border-purple-400 italic"></div>
+                    </div>
+
+                    <!-- Ferramenta 2: Planejador de GTM -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-purple-50">
+                        <h3 class="font-bold text-purple-800 mb-4 flex items-center">
+                            Delineador de Plano de Trade ✨
+                        </h3>
+                        <div class="space-y-3">
+                            <input type="text" id="categoryInput" placeholder="Ex: Dermocosméticos Anti-idade" class="w-full px-4 py-2 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-pink-500 outline-none">
+                            <button onclick="planTradeStrategy()" id="planBtn" class="w-full bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 rounded-xl transition shadow-lg flex items-center justify-center">
+                                Gerar Estratégia de Canal ✨
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resultado Amplo da IA -->
+                <div id="aiResponseArea" class="mt-8 hidden">
+                    <div class="bg-white rounded-2xl p-6 border-t-4 border-pink-500 shadow-inner">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-widest text-pink-500">Recomendação da Maria ✨</span>
+                            <button onclick="clearAI()" class="text-gray-400 hover:text-gray-600 text-xs">Limpar</button>
+                        </div>
+                        <div id="aiContent" class="text-sm leading-relaxed text-gray-800 space-y-4 whitespace-pre-wrap"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: Contexto de Mercado -->
+        <section id="context" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
+            <div class="lg:col-span-5 space-y-6">
+                <h2 class="text-3xl font-bold text-gray-900 border-l-4 border-pink-500 pl-4">O Cenário do Varejo: <br><span class="text-purple-800">Fragmentação vs. Consolidação</span></h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Em minha experiência gerindo P&L em diversas regiões, o maior choque para CMOs globais ao entrar no Brasil é a <strong>complexidade de canais</strong>.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Globalmente, o mercado é consolidado (ex: CVS, Walgreens). No Brasil, lidamos com uma "cauda longa" de mais de 80.000 farmácias independentes. Isso exige uma estratégia de RTM (Route-to-Market) focada em distribuidores e força de vendas indireta.
+                </p>
+                <div class="bg-white p-4 rounded-lg shadow-md border-t-2 border-teal-500">
+                    <h4 class="font-bold text-teal-700 mb-2">Insight Chave</h4>
+                    <p class="text-sm text-gray-600">No Brasil, o canal de Farmácias Independentes gera volume, enquanto as "Contas Chave" (Raia Drogasil, Panvel) geram equity de marca.</p>
+                </div>
+            </div>
+            <div class="lg:col-span-7 bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-lg font-bold text-gray-700 mb-4">Composição do Canal (Share de Volume)</h3>
+                <div class="chart-container">
+                    <canvas id="marketChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Loja Perfeita -->
+        <section id="perfect-store" class="bg-white rounded-2xl shadow-xl p-8 md:p-12 overflow-hidden relative scroll-mt-24">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-pink-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50 -mr-16 -mt-16"></div>
+            
+            <div class="relative z-10 text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">O Programa "Loja Perfeita"</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">
+                    Execução é a única estratégia que o shopper vê. Medimos a saúde do PDV usando os KPIs fundamentais. Este gráfico compara o padrão ideal vs a realidade do mercado.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="chart-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-700 font-bold text-lg flex-shrink-0">1</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Disponibilidade (OSA)</h4>
+                            <p class="text-sm text-gray-600">On-Shelf Availability é inegociável. Em Pharma, ruptura significa perda de tratamento para o paciente.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg flex-shrink-0">2</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Share of Shelf (SOS)</h4>
+                            <p class="text-sm text-gray-600">Sua visibilidade deve ser proporcional ou superior ao seu share. No Beauty, o nível dos olhos é a "Zona de Ouro".</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Trade Digital -->
+        <section id="digital" class="space-y-8 scroll-mt-24">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-900">A Jornada Digital do Shopper</h2>
+                <p class="text-gray-500 mt-2 uppercase tracking-wide font-semibold text-sm">Do Brick & Mortar ao Ecossistema Omnichannel</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-gray-900 to-gray-800 text-white rounded-xl p-8 shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-pink-400">Retail Media</h3>
+                    <p class="text-gray-300 mb-6 text-sm">
+                        O investimento está migrando dos pontos extras físicos para banners digitais e CRM.
+                    </p>
+                    <div class="chart-container h-64">
+                        <canvas id="lineChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                    <h3 class="text-xl font-bold mb-4 text-purple-700">Missões de Compra</h3>
+                    <div id="plotlyChart" class="w-full h-[300px]"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Referências -->
+        <section id="references" class="bg-purple-50 rounded-3xl p-10 scroll-mt-24">
+            <h2 class="text-3xl font-bold text-center mb-10 text-purple-900">O Guia da Maria</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-4">📚</div>
+                    <h3 class="font-bold text-lg mb-4 text-gray-800">Bibliografia Essencial</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li><strong>"Shopper Marketing"</strong> - Stahlberg</li>
+                        <li><strong>"Por que Compramos"</strong> - Paco Underhill</li>
+                        <li><strong>"Trade Marketing"</strong> - Alvarez</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-4">🏢</div>
+                    <h3 class="font-bold text-lg mb-4 text-gray-800">Agências de Referência</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li>TracyLocke</li>
+                        <li>The Integer Group</li>
+                        <li>Toolbox (Insights)</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="font-bold text-lg mb-4 text-gray-800">Conceitos Estratégicos</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-purple-100 text-xs rounded">JBP</span>
+                        <span class="px-2 py-1 bg-pink-100 text-xs rounded">Gerenciamento de Categoria</span>
+                        <span class="px-2 py-1 bg-teal-100 text-xs rounded">Retail Media</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8 text-center mt-20">
+        <p class="text-sm text-gray-400">© 2024 Trade Strategy Insights. Powered by Gemini API ✨</p>
+    </footer>
+
+    <script>
+        // --- Gemini API Setup ---
+        const apiKey = ""; // Chave fornecida pelo ambiente
+        const modelName = "gemini-2.5-flash-preview-09-2025";
+
+        async function callGemini(prompt) {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }]
+            };
+
+            let delay = 1000;
+            for (let i = 0; i < 5; i++) {
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    const data = await response.json();
+                    return data.candidates?.[0]?.content?.parts?.[0]?.text;
+                } catch (error) {
+                    if (i === 4) throw error;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    delay *= 2;
+                }
+            }
+        }
+
+        // --- AI Actions ---
+        async function generateInsight() {
+            const btn = document.getElementById('insightBtn');
+            const resultArea = document.getElementById('insightResult');
+            const originalText = btn.innerText;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="loading-dots">Analisando Mercado</span>';
+            resultArea.classList.add('hidden');
+
+            const prompt = "Como Maria, CMO sênior especialista em Trade Marketing, analise o fato de que o Brasil tem 45% do mercado em farmácias independentes enquanto o mundo tem apenas 10%. Dê uma recomendação curta e ácida sobre como gerir a força de vendas indireta para dermocosméticos.";
+
+            try {
+                const insight = await callGemini(prompt);
+                resultArea.innerText = insight;
+                resultArea.classList.remove('hidden');
+            } catch (error) {
+                resultArea.innerText = "Erro ao conectar com a inteligência da Maria. Tente novamente.";
+                resultArea.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.innerText = originalText;
+            }
+        }
+
+        async function planTradeStrategy() {
+            const category = document.getElementById('categoryInput').value;
+            if (!category) {
+                alert("Por favor, insira uma categoria para planejar.");
+                return;
+            }
+
+            const btn = document.getElementById('planBtn');
+            const responseArea = document.getElementById('aiResponseArea');
+            const contentArea = document.getElementById('aiContent');
+            const originalText = btn.innerText;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="loading-dots">Planejando GTM</span>';
+            responseArea.classList.add('hidden');
+
+            const prompt = `Como Maria, CMO sênior, elabore um plano de Trade Marketing de 3 pontos para a categoria "${category}". Foque em: 1. Canal Prioritário (Considerando fragmentação BR), 2. Mecânica de Loja Perfeita, 3. Alocação de Retail Media. Seja profissional, estratégica e direta.`;
+
+            try {
+                const plan = await callGemini(prompt);
+                contentArea.innerHTML = plan.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+                responseArea.classList.remove('hidden');
+                responseArea.scrollIntoView({ behavior: 'smooth' });
+            } catch (error) {
+                alert("Falha na geração estratégica.");
+            } finally {
+                btn.disabled = false;
+                btn.innerText = originalText;
+            }
+        }
+
+        function clearAI() {
+            document.getElementById('aiResponseArea').classList.add('hidden');
+            document.getElementById('insightResult').classList.add('hidden');
+        }
+
+        // --- Chart.js Implementations (Maintaining original logic) ---
+        function wrapLabel(str, maxLen = 16) {
+            if (str.length <= maxLen) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+            for (let i = 1; i < words.length; i++) {
+                if (currentLine.length + 1 + words[i].length <= maxLen) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        const commonTooltip = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    return Array.isArray(label) ? label.join(' ') : label;
+                }
+            }
+        };
+
+        // Charts
+        window.onload = function() {
+            const ctxMarket = document.getElementById('marketChart').getContext('2d');
+            new Chart(ctxMarket, {
+                type: 'bar',
+                data: {
+                    labels: ['Mercado Brasil', 'Global (Média)'],
+                    datasets: [
+                        { label: 'Grandes Redes', data: [35, 75], backgroundColor: '#4C1D95' },
+                        { label: 'Independentes', data: [45, 10], backgroundColor: '#EC4899' },
+                        { label: 'Perfumarias', data: [20, 15], backgroundColor: '#14B8A6' }
+                    ]
+                },
+                options: { 
+                    responsive: true, maintainAspectRatio: false, 
+                    scales: { x: { stacked: true }, y: { stacked: true, max: 100 } },
+                    plugins: { tooltip: commonTooltip }
+                }
+            });
+
+            const ctxRadar = document.getElementById('radarChart').getContext('2d');
+            new Chart(ctxRadar, {
+                type: 'radar',
+                data: {
+                    labels: ['Disponibilidade', 'Visibilidade', 'Preço', 'Promoção', 'Exposição Extra'].map(l => wrapLabel(l, 12)),
+                    datasets: [
+                        { label: 'Alvo Global', data: [98, 45, 95, 90, 80], borderColor: '#4C1D95', backgroundColor: 'rgba(76, 29, 149, 0.2)' },
+                        { label: 'Realidade Execução', data: [82, 30, 85, 65, 50], borderColor: '#EC4899', backgroundColor: 'rgba(236, 72, 153, 0.2)' }
+                    ]
+                },
+                options: { 
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { tooltip: commonTooltip }
+                }
+            });
+
+            const ctxLine = document.getElementById('lineChart').getContext('2d');
+            new Chart(ctxLine, {
+                type: 'line',
+                data: {
+                    labels: ['2020', '2021', '2022', '2023', '2024'],
+                    datasets: [{ label: '% Verba Digital', data: [5, 12, 18, 28, 40], borderColor: '#EC4899', tension: 0.4 }]
+                },
+                options: { responsive: true, maintainAspectRatio: false }
+            });
+
+            // Plotly
+            const trace1 = {
+                x: [15, 8, 25, 5], y: [30, 45, 10, 15],
+                text: ['Dermo', 'Pharma', 'Suplementos', 'Mass'],
+                mode: 'markers+text',
+                marker: { size: [40, 50, 30, 45], color: ['#EC4899', '#4C1D95', '#14B8A6', '#F59E0B'] },
+                type: 'scatter'
+            };
+            Plotly.newPlot('plotlyChart', [trace1], { 
+                title: 'Matriz de Categorias', margin: {t:30, b:30, l:30, r:30},
+                paper_bgcolor: 'rgba(0,0,0,0)', plot_bgcolor: 'rgba(0,0,0,0)'
+            });
+        };
+    </script>
+</body>
+</html>
